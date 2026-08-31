@@ -212,7 +212,7 @@ Testkommandot startar frontend och backend automatiskt och stänger dem efter te
 
 4. Navigera till din backend-mapp och starta din server med node server.js.
 
-5. Navigera till din frontend-mapp. Kör följande:
+5. Navigera till din frontend-mapp i ett nytt terminalfönster. Kör följande:
 
 ```
 npm install
