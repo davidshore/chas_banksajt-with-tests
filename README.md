@@ -204,7 +204,7 @@ Testkommandot startar frontend och backend automatiskt och stänger dem efter te
 
 ## Publicera på aws
 
-1. Öveför hela projektet till din ec2-instans med t.ex. `rsync`
+1. Överför hela projektet till din ec2-instans med t.ex. `rsync`
 
 2. Logga in på din instans med ssh och gå med cd dit projektet ligger.
 
