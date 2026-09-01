@@ -45,8 +45,8 @@ Här kan man se sitt saldo och sätta in pengar på kontot. För att göra detta
 
 ## Hur du klarar uppgiften
 
-1. Öppna en terminal och gå med `cd` där du vill skapa projektet.
-2. Skapa där en folder: bank och gå med `cd` in i foldern.
+1. Klicka på knappen i uppgfiten för att kopiera repot till ditt github-konto
+2. Klona repot till din dator med `git clone ...`
 
 ### Skapa frontend
 
